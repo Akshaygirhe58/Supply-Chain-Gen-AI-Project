@@ -1,0 +1,147 @@
+# Supply Chain Management Policy & Best Practices Guide
+
+## 1. Lead Time Management
+
+### 1.1 Lead Time Thresholds
+Lead time is the total time from placing an order to receiving goods. Industry best practices define:
+- **Green Zone (0–14 days):** Acceptable lead time. No immediate action required.
+- **Amber Zone (15–21 days):** Monitor closely. Begin evaluating alternative suppliers.
+- **Red Zone (>21 days):** Critical. Expedite orders, activate backup suppliers, or airfreight critical items.
+
+### 1.2 Actions for Long Lead Times
+When lead time exceeds 21 days, procurement teams should:
+1. Contact the supplier immediately to identify root cause (capacity, raw materials, logistics).
+2. Evaluate alternative qualified suppliers in the approved vendor list.
+3. Consider splitting orders between multiple suppliers to reduce dependency.
+4. Negotiate partial shipments to receive critical stock earlier.
+5. Increase safety stock levels by 20–30% for high-lead-time SKUs.
+
+### 1.3 Supplier Lead Time Benchmarks by Region
+- Europe: 10–18 days average
+- Asia-Pacific: 18–35 days average
+- Americas: 12–22 days average
+- Middle East/Africa: 20–40 days average
+
+---
+
+## 2. Stock Level Management
+
+### 2.1 Reorder Point Policy
+The reorder point (ROP) is the inventory level at which a new order must be placed to avoid stockout.
+
+**Formula:** ROP = (Average Daily Demand × Lead Time) + Safety Stock
+
+When current stock falls **below the reorder point**, an order must be immediately triggered. When stock falls **below 50% of the reorder point**, this is a critical shortage requiring emergency procurement.
+
+### 2.2 Safety Stock Guidelines
+Safety stock protects against demand variability and supply delays:
+- **Standard items:** Safety stock = 1–2 weeks of average demand
+- **Critical/high-value items:** Safety stock = 3–4 weeks of average demand
+- **Long lead-time items (>21 days):** Safety stock = 4–6 weeks of average demand
+
+### 2.3 Low Stock Actions
+When stock drops below the reorder point:
+1. Immediately raise a purchase order to the primary supplier.
+2. Simultaneously alert the secondary supplier as a precaution.
+3. Notify production planning to adjust schedules if lead time exceeds 14 days.
+4. Consider emergency stock transfer from other regional warehouses.
+5. Flag for management review if stockout risk is within 5 business days.
+
+---
+
+## 3. Defect Rate & Quality Management
+
+### 3.1 Acceptable Quality Limits (AQL)
+Defect rate is the percentage of units found defective upon inspection. Policy thresholds:
+- **Acceptable (0–1%):** Continue as normal. Log for trend monitoring.
+- **Watch Zone (1–3%):** Issue formal Supplier Corrective Action Request (SCAR). Schedule quality audit within 30 days.
+- **Critical (>3%):** Place supplier on probation. Halt new orders pending root cause analysis. Activate alternative supplier.
+- **Disqualification (>8% sustained over 3 months):** Remove from approved vendor list.
+
+### 3.2 Quality Corrective Action Process
+For defect rates exceeding 3%:
+1. Issue a formal SCAR (Supplier Corrective Action Request) within 48 hours.
+2. Request 8D root cause analysis from supplier within 10 business days.
+3. Conduct an on-site quality audit if defect rate exceeds 5%.
+4. Implement incoming inspection 100% (instead of sampling) until resolved.
+5. Evaluate financial penalties per contract terms for repeat violations.
+
+### 3.3 Categories of Defects
+- **Critical defects:** Safety or regulatory non-compliance — zero tolerance.
+- **Major defects:** Functional failure — action required per AQL thresholds above.
+- **Minor defects:** Cosmetic or labelling issues — acceptable up to 2%.
+
+---
+
+## 4. Supplier Performance Management
+
+### 4.1 Supplier Scorecard
+All suppliers are evaluated quarterly on:
+- **On-Time Delivery (OTD):** Target ≥ 95%
+- **Quality (Defect Rate):** Target < 1.5%
+- **Lead Time Compliance:** Target within ±10% of agreed lead time
+- **Responsiveness:** Response to issues within 24 hours
+
+### 4.2 Supplier Classification
+- **Tier 1 (Strategic):** >$1M annual spend, critical components — require quarterly reviews.
+- **Tier 2 (Preferred):** $100K–$1M annual spend — require annual reviews.
+- **Tier 3 (Approved):** <$100K — transactional; monitor performance only.
+
+### 4.3 Supplier Diversification Policy
+To reduce supply chain risk:
+- No single supplier should represent >40% of spend for any critical component category.
+- At least 2 qualified suppliers must exist for all Tier 1 components.
+- Geographic diversification required for components with lead time >21 days.
+
+### 4.4 Delivery Delay Management
+When a supplier reports or demonstrates a delivery delay:
+1. Request revised delivery date and reason within 24 hours.
+2. Assess impact on production schedule and customer commitments.
+3. Evaluate expedite options: airfreight, partial shipment, alternative routing.
+4. Escalate to management if delay exceeds 5 business days.
+5. Document in supplier performance record for scorecard.
+
+---
+
+## 5. Inventory Optimization
+
+### 5.1 ABC Classification
+Classify inventory by value and criticality:
+- **Class A (High Value):** Top 20% of SKUs by annual spend — tight control, frequent review.
+- **Class B (Medium Value):** Next 30% — moderate control, regular review.
+- **Class C (Low Value):** Bottom 50% — loose control, periodic review.
+
+### 5.2 Demand Forecasting
+- Use 3-month rolling average for stable demand items.
+- Use seasonal adjustment for items with >20% demand variability.
+- Update forecasts monthly and communicate to suppliers 6 weeks in advance.
+
+### 5.3 Inventory KPIs
+- **Inventory Turnover:** Target 8–12x per year for standard items.
+- **Days on Hand:** Target 30–45 days for most items; 60–90 days for long lead-time items.
+- **Fill Rate:** Target ≥ 98% for critical production items.
+- **Carrying Cost:** Should not exceed 25% of inventory value annually.
+
+---
+
+## 6. Risk Management
+
+### 6.1 Supply Chain Risk Categories
+- **Supplier risk:** Financial instability, quality issues, capacity constraints.
+- **Geopolitical risk:** Trade restrictions, tariffs, political instability in supplier countries.
+- **Logistics risk:** Port congestion, carrier capacity, natural disasters.
+- **Demand risk:** Sudden demand spikes, customer cancellations.
+
+### 6.2 Risk Mitigation Strategies
+- Maintain strategic safety stock for high-risk, long-lead-time items.
+- Dual-source all critical components with >20 days lead time.
+- Establish consignment stock agreements with key suppliers.
+- Conduct quarterly supply chain risk assessments.
+- Develop and test business continuity plans annually.
+
+### 6.3 Business Continuity Triggers
+Activate business continuity procedures when:
+- A supplier cannot fulfil more than 30% of committed volume.
+- A natural disaster or geopolitical event affects a key supply region.
+- A quality issue results in recall of more than 5% of inventory.
+- Lead times increase by more than 50% above baseline.
